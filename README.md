@@ -1,5 +1,9 @@
 # Ghost Apps
 
+## Ekran Görüntüsü
+
+![Ghost Apps ekran görüntüsü](GhostApps-kartlar-isimler-blurlu.png)
+
 Android TV için uygulama gizleme ve düzenleme uygulaması. Ghost Apps, Android TV cihazınızdaki uygulamaları gizlemenize ve ana ekranınızı daha düzenli kullanmanıza yardımcı olur.
 
 ## İndirme

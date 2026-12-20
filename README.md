@@ -1,6 +1,6 @@
 # Ghost Apps
 
-Ghost Apps, Android TV (ve Google TV) kullananların sıkça karşılaştığı bir sorunu çözer: Bazı uygulamalar (özellikle sideload edilenler) kurulduğu hâlde Ana Ekran'da veya Uygulamalar bölümünde görünmüyor. Google'ın kendi kısıtlamaları yüzünden 'Leanback' desteği olmayan uygulamalar otomatik olarak gizleniyor. Bu sorunu çözmek için ürettim.
+Ghost Apps, Android TV (ve Google TV) kullananların sıkça karşılaştığı bir sorunu çözer: Bazı uygulamalar (özellikle sideload edilenler) kurulduğu hâlde Ana Ekran'da veya Uygulamalar bölümünde görünmüyor. Google'ın kendi kısıtlamaları yüzünden 'Leanback' desteği olmayan uygulamalar otomatik olarak gizleniyor. Bu sorunu çözmek için üretildi.
 
 ## Ekran Görüntüsü
 
